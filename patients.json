@@ -1,0 +1,58 @@
+[
+    {
+        "patient_id": 3,
+        "patient_name": "sanoosh",
+        "age": 22,
+        "gender": "Male",
+        "disease": "sscshhh"
+    },
+    {
+        "patient_id": 5,
+        "patient_name": "jjnwdjw",
+        "age": 23,
+        "gender": "Male",
+        "disease": "dcde"
+    },
+    {
+        "patient_id": 6,
+        "patient_name": " x bshbhs",
+        "age": 23,
+        "gender": "Male",
+        "disease": "dcs"
+    },
+    {
+        "patient_id": 7,
+        "patient_name": "nitalakshan",
+        "age": 7,
+        "gender": "Male",
+        "disease": "fever"
+    },
+    {
+        "patient_id": 8,
+        "patient_name": "fgog",
+        "age": 12,
+        "gender": "Male",
+        "disease": "ccd"
+    },
+    {
+        "patient_id": 9,
+        "patient_name": "vamsiu",
+        "age": 12,
+        "gender": "Male",
+        "disease": "eddgeueh"
+    },
+    {
+        "patient_id": 10,
+        "patient_name": "koko",
+        "age": 23,
+        "gender": "Male",
+        "disease": "ddd"
+    },
+    {
+        "patient_id": 11,
+        "patient_name": "anoosh",
+        "age": 8,
+        "gender": "Male",
+        "disease": "fever,cold,"
+    }
+]
